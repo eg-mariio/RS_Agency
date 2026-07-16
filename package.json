@@ -2,6 +2,8 @@
   "name": "rs-web",
   "version": "0.1.0",
   "private": true,
+  "homepage": "https://eg-mariio.github.io/RS_Agency",
+
   "dependencies": {
     "@emailjs/browser": "^4.4.1",
     "@fortawesome/react-fontawesome": "^3.3.1",
@@ -14,6 +16,7 @@
     "react-scripts": "5.0.1",
     "web-vitals": "^2.1.4"
   },
+
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
@@ -22,12 +25,14 @@
     "predeploy": "npm run build",
     "deploy": "gh-pages -d build"
   },
+
   "eslintConfig": {
     "extends": [
       "react-app",
       "react-app/jest"
     ]
   },
+
   "browserslist": {
     "production": [
       ">0.2%",
@@ -40,8 +45,8 @@
       "last 1 safari version"
     ]
   },
+
   "devDependencies": {
-    "gh-pages": "^6.3.0",
-    "homepage": "https://eg-mariio.github.io/RS_Agency"
+    "gh-pages": "^6.3.0"
   }
 }
