@@ -1,0 +1,180 @@
+.form .container {
+    display: flex;
+    margin-top: 200px;  
+    gap: 50px; 
+}
+.form .container .right {
+    direction: rtl;
+    width: 60%;
+}
+.form .container .right h2 {
+    font-size: 45px;
+}
+.form .container .right p {
+    font-size: 20px;
+    margin-bottom: 20px;
+    width: 80%;
+}
+form {
+    background-color: var(--card-bg-trans);
+    padding: 40px 10px;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+    box-shadow: 0 0 8px var(--shadow-color);
+    border: 1px solid var(--border-color);
+    transition: background-color 0.3s, border-color 0.3s;
+}
+.form .container .form_inp {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.form .container form .inp {
+    width: 49%;
+
+}
+.form .container form label {
+    display: block;
+    margin-bottom: 10px;
+}
+.form .container form .inp input , select , textarea {
+    all: unset;
+    width: 100%;
+    background-color: var(--bg-color);
+    border: 1px solid var(--border-color);
+    color: var(--text-color);
+    padding: 10px 20px;
+    box-sizing: border-box;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+}
+.form .container form textarea {
+    width: 100%;
+    height: 100px;
+}
+.form .container form button {
+    all: unset;
+    background-color: var(--accent-color);
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 50px;
+    -webkit-border-radius: 50px;
+    -moz-border-radius: 50px;
+    -ms-border-radius: 50px;
+    -o-border-radius: 50px;
+    margin-top: 40px;
+    cursor: pointer;
+}
+
+
+
+
+
+
+.form .container .left {
+    width: 40%;
+}
+.form .container .left  iframe {
+    width: 100%;
+    height: 300px;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+    background-color: var(--card-bg-trans);
+    border: 1px solid var(--border-color);
+    padding: 10px;
+}
+.form .container .left .boxs .box{
+   width: 47%; 
+   text-align: right;
+}
+.form .container .left .boxs .box i {
+    margin-left: 10px;
+    font-size: 20px;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+}
+.form .container .left .boxs .box h3 {
+    font-size: 15px;
+    text-align: center;
+    margin-top: 10px;
+}
+.form .container .left .boxs .time {
+    width: 100%;
+    text-align: right;
+}
+.form .container .left .boxs .time div {
+    display: flex;
+    justify-content: space-between;
+    direction: rtl ;
+    margin-top: 20px;
+}
+.form .container .left .action {
+    display: flex;
+    direction: rtl;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+.form .container .left .whatsapp-btn {
+    display: inline-block;
+    background-color: #25d366;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 10px ;
+    -webkit-border-radius: 10px ;
+    -moz-border-radius: 10px ;
+    -ms-border-radius: 10px ;
+    -o-border-radius: 10px ;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.3s, transform 0.2s;
+    &:hover {
+        background-color: #128c7e;
+        transform: scale(1.02);
+    }
+}
+.form .container .left .icons a {
+    color: var(--text-color);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+.form .container .left .icons a:hover i {
+    color: var(--accent-color);
+    background-color: var(--border-color);
+}
+.form .container .left .icons i {
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    font-size: 20px;
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    color: var(--text-color);
+    margin-right: 10px;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+    transition: color 0.3s, background-color 0.3s, border-color 0.3s;
+}
+.form .container form select option {
+    background-color: var(--card-bg);
+    color: var(--text-color);
+}
+.form .container form input::placeholder,
+.form .container form textarea::placeholder {
+    color: var(--text-muted);
+}

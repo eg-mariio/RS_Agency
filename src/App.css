@@ -1,38 +1,47 @@
-.App {
-  text-align: center;
+:root {
+  --bg-color: #111;
+  --text-color: #ddd;
+  --text-muted: #bbb;
+  --card-bg: #222;
+  --card-bg-trans: rgba(34, 34, 34, 0.7);
+  --header-bg: #222;
+  --footer-bg: #000;
+  --border-color: #333;
+  --shadow-color: rgba(0, 0, 0, 0.3);
+  --accent-color: #2E5BFF;
+  --accent-secondary: #00F0FF;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+[data-theme="light"] {
+  --bg-color: #f5f7fb;
+  --text-color: #222;
+  --text-muted: #555;
+  --card-bg: #ffffff;
+  --card-bg-trans: rgba(255, 255, 255, 0.85);
+  --header-bg: #ffffff;
+  --footer-bg: #e5e5e5;
+  --border-color: #ddd;
+  --shadow-color: rgba(0, 0, 0, 0.1);
+  --accent-color: #2E5BFF;
+  --accent-secondary: #0088cc;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+*{
+  padding: 0;
+  margin: 0;
+  font-family: cairo;
+  list-style: none;
+  text-decoration: none;
+  border: none;
+  box-sizing: border-box;
+}
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s, color 0.3s;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.container {
+  width: 80%;
+  margin: auto;
 }

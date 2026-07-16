@@ -1,0 +1,132 @@
+.print .container main h2 ,.print .container main p {
+    width: 60%;
+    text-align: center;
+    margin: 50px auto 10px;
+}
+.print .container main p {
+    margin: 0px auto;
+}
+.print .container main {
+    text-align: center;
+}
+
+
+
+.our-print-work {
+    margin-top: 200px;
+    direction: rtl;
+}
+.our-print-work .boxs .box {
+    width: 45%;
+    position: relative;
+    &::after {
+        content: "";
+        background-color: rgba(0, 0, 0, 0.5);
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        top: 0;
+        left: 0;
+        opacity: 0;
+        transition: 0.5s;
+        -webkit-transition: 0.5s;
+        -moz-transition: 0.5s;
+        -ms-transition: 0.5s;
+        -o-transition: 0.5s;
+}
+    &:hover::after , &:hover .over{
+        opacity: 1;
+    }
+}
+.our-print-work .boxs .box .over {
+    position: absolute;
+    bottom: 0;
+    right: 10px ;
+    text-align: right;
+    z-index: 11111;
+    opacity: 0;
+    transition: 0.5s;
+    -webkit-transition: 0.5s;
+    -moz-transition: 0.5s;
+    -ms-transition: 0.5s;
+    -o-transition: 0.5s;
+}
+.our-print-work .boxs .box .over h4 {
+    color: #2E5BFF;
+    font-size: 18px;
+}
+.our-print-work .boxs .box img{
+    width: 100%;
+}
+.our-print-work .boxs .box button {
+    all: unset;
+    cursor: pointer;
+    &:hover i{
+        transform: translateX(-10px);
+        -webkit-transform: translateX(-10px);
+        -moz-transform: translateX(-10px);
+        -ms-transform: translateX(-10px);
+        -o-transform: translateX(-10px);
+        transition: 0.5s;
+        -webkit-transition: 0.5s;
+        -moz-transition: 0.5s;
+        -ms-transition: 0.5s;
+        -o-transition: 0.5s;
+}
+}
+.our-print-work .boxs .box button i {
+    background-color: transparent;
+    font-size: 20px;
+
+}
+
+
+
+
+
+
+
+
+
+.print .contact {
+    background-color: var(--card-bg-trans);
+    border: 1px solid var(--border-color);
+    color: var(--text-color);
+    direction: rtl;
+    display: flex;
+    flex-direction: column;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+.print .contact h2 {
+    font-size: 60px;
+    width: 70%;
+    text-align: center;
+    line-height: 1.3;
+}
+.print .contact p {
+    font-size: 20px;
+    width: 60%;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.print .contact  .btn button:nth-child(1) {
+    background-color: var(--border-color);
+    color: var(--text-color);
+    border-radius: 50px;
+    -webkit-border-radius: 50px;
+    -moz-border-radius: 50px;
+    -ms-border-radius: 50px;
+    -o-border-radius: 50px;
+    margin-left: 20px;
+    transition: background-color 0.3s, color 0.3s;
+}
+.print .contact  .btn button:nth-child(2) {
+    background-color: var(--accent-color);
+    color: #fff;
+    border-radius: 50px;
+    -webkit-border-radius: 50px;
+    -moz-border-radius: 50px;
+    -ms-border-radius: 50px;
+    -o-border-radius: 50px;
+    margin-left: 20px;
+}
